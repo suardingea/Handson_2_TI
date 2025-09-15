@@ -3,6 +3,8 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Handson_1_B.iml" filepath="$PROJECT_DIR$/Handson_1_B.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JavaSyntaxPractice/JavaSyntaxPractice.iml" filepath="$PROJECT_DIR$/JavaSyntaxPractice/JavaSyntaxPractice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Handson_2_TI/JavaSyntaxPractice_2/JavaSyntaxPractice_2.iml" filepath="$PROJECT_DIR$/Handson_2_TI/JavaSyntaxPractice_2/JavaSyntaxPractice_2.iml" />
     </modules>
   </component>
 </project>
